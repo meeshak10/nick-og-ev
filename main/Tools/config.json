@@ -1,0 +1,9 @@
+{
+    "board": {
+        "fqbn": "arduino:avr:uno",
+        "options": "",
+        "core": "arduino:avr",
+        "core_url": ""
+    },
+    "description": "Arduino Elegoo Uno R3"
+}

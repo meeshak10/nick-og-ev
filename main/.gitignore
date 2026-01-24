@@ -1,0 +1,37 @@
+# Arduino/Teensy build files
+*.hex
+*.elf
+*.bin
+*.map
+*.eep
+*.lss
+*.sym
+
+# Compiled Object files
+*.o
+*.obj
+*.d
+
+# IDE files
+.vscode/
+.vs/
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*~
+*.tmp
+*.bak
+*.swp
+__pycache__
+
+# SD card log files (optional - remove if you want to commit sample logs)
+*.csv
+evlog.csv
+
+Build/
+Logs/
