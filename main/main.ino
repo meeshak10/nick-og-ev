@@ -24,7 +24,7 @@ constexpr int cruise_pwm = 100;
 #define ENCB 3
 #define BUTTON 12
 
-#define LASER 4
+#define MOTOR_EN 4  // Motor driver enable pin (directly on H-bridge chip)
 
 #define DIR1 8
 #define DIR2 7
@@ -499,7 +499,8 @@ void setup() {
     pinMode(DIR2, OUTPUT);
     pinMode(MOTOR, OUTPUT);
     pinMode(BUTTON, INPUT_PULLUP);
-    pinMode(LASER, OUTPUT);
+    pinMode(MOTOR_EN, OUTPUT);
+    digitalWrite(MOTOR_EN, HIGH);  // Enable motor driver
 
     Serial.println(F("Nick EV Ready"));
     Serial.println(F("  Short press: Start run"));
